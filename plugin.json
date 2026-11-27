@@ -1,0 +1,18 @@
+{
+  "name": "sceneagent",
+  "displayName": "SceneAgent",
+  "version": "1.0.1",
+  "description": "Real2sim for robotics simulation engineers: turn 3D Gaussian splats, photogrammetry, LiDAR and video into simulation-ready OpenUSD and MJCF scenes with predicted physics, articulated joints and Digital Sisters for Isaac Sim, Isaac Lab and MuJoCo.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Luke Hollis",
+    "url": "https://sceneagent.dev"
+  },
+  "homepage": "https://sceneagent.dev",
+  "repository": "https://github.com/lukehollis/sceneagent-mcp",
+  "suggestedPrompts": [
+    "List my SceneAgent scenes and inspect the kitchen scene's objects and USD readiness",
+    "Generate five Digital Sisters of my scene with varied lighting",
+    "Show my latest robot policy evaluation experiment and rollout metrics"
+  ]
+}

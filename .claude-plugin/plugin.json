@@ -18,5 +18,11 @@
     "openusd",
     "mjcf",
     "gaussian-splatting"
-  ]
+  ],
+  "mcpServers": {
+    "sceneagent": {
+      "type": "http",
+      "url": "https://app.sceneagent.dev/mcp"
+    }
+  }
 }
