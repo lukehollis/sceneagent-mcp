@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.sceneagent/sceneagent",
+  "title": "SceneAgent: Real2Sim Scenes for Isaac Sim, MuJoCo and USD",
+  "description": "Real2sim: turn 3D scans, splats and video into sim-ready robot scenes for Isaac Sim and MuJoCo.",
+  "version": "1.0.1",
+  "websiteUrl": "https://sceneagent.dev",
+  "repository": {
+    "url": "https://github.com/lukehollis/sceneagent-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://sceneagent.dev/sceneagent-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.sceneagent.dev/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tags": [
+        "real2sim",
+        "real2sim2real",
+        "sim-ready",
+        "robotics",
+        "simulation",
+        "isaac-sim",
+        "isaac-lab",
+        "mujoco",
+        "openusd",
+        "mjcf",
+        "gaussian-splatting",
+        "3dgs",
+        "digital-twin",
+        "synthetic-data",
+        "robot-learning"
+      ]
+    }
+  }
+}

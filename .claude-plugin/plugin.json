@@ -1,0 +1,22 @@
+{
+  "name": "sceneagent",
+  "version": "1.0.1",
+  "description": "Turn 3D captures, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim, Isaac Lab and MuJoCo",
+  "author": {
+    "name": "Luke Hollis",
+    "url": "https://sceneagent.dev"
+  },
+  "homepage": "https://sceneagent.dev",
+  "repository": "https://github.com/lukehollis/sceneagent-mcp",
+  "license": "MIT",
+  "keywords": [
+    "real2sim",
+    "robotics",
+    "isaac-sim",
+    "isaac-lab",
+    "mujoco",
+    "openusd",
+    "mjcf",
+    "gaussian-splatting"
+  ]
+}

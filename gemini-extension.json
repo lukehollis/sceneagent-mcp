@@ -1,0 +1,10 @@
+{
+  "name": "sceneagent",
+  "version": "1.0.1",
+  "description": "Turn 3D captures, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim and MuJoCo",
+  "mcpServers": {
+    "sceneagent": {
+      "httpUrl": "https://app.sceneagent.dev/mcp"
+    }
+  }
+}

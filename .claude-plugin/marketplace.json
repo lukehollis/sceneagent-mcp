@@ -1,0 +1,20 @@
+{
+  "name": "sceneagent-mcp",
+  "owner": {
+    "name": "Luke Hollis",
+    "url": "https://sceneagent.dev"
+  },
+  "metadata": {
+    "description": "SceneAgent MCP connector for real2sim OpenUSD and MJCF robot simulation scenes"
+  },
+  "plugins": [
+    {
+      "name": "sceneagent",
+      "source": "./",
+      "description": "Turn 3D captures, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim, Isaac Lab and MuJoCo",
+      "version": "1.0.1",
+      "category": "developer-tools",
+      "homepage": "https://sceneagent.dev"
+    }
+  ]
+}
