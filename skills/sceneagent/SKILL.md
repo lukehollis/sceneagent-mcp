@@ -15,7 +15,7 @@ SceneAgent (`https://app.sceneagent.dev/mcp`) turns real-world 3D captures into 
    - Call `list_experiments` and `get_experiment` to inspect policy evaluations, Digital Sisters runs and failure breakdowns.
 
 2. **Upload and convert a new 3D capture**
-   - For local photo sets, videos or scans, call `create_capture_upload` with relative file paths and byte sizes, run the returned parallel upload command (or verify with `finalize_capture_upload`), and submit conversion with `upload_and_process_capture`.
+   - For local photo sets, videos or scans, call `create_capture_upload` with relative file paths and byte sizes to obtain presigned object-storage targets, upload each file to its presigned URL, call `finalize_capture_upload` to verify byte sizes, and submit conversion with `upload_and_process_capture`.
    - Conversion segments objects, estimates physical properties (material, mass, friction, rigidity), decomposes articulated parts and joints, and exports OpenUSD and MJCF packages.
 
 3. **Quote before metered GPU compute**

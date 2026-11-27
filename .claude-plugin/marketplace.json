@@ -12,7 +12,7 @@
       "name": "sceneagent",
       "source": "./",
       "description": "Turn 3D captures, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim, Isaac Lab and MuJoCo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "developer-tools",
       "homepage": "https://sceneagent.dev"
     }

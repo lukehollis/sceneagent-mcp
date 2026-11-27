@@ -1,7 +1,7 @@
 {
   "name": "sceneagent",
   "displayName": "SceneAgent",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Real2sim for robotics simulation engineers: turn 3D Gaussian splats, photogrammetry, LiDAR and video into simulation-ready OpenUSD and MJCF scenes with predicted physics, articulated joints and Digital Sisters for Isaac Sim, Isaac Lab and MuJoCo.",
   "logo": "assets/icon.png",
   "author": {
