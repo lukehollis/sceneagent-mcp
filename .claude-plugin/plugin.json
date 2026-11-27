@@ -25,5 +25,9 @@
       "url": "https://app.sceneagent.dev/mcp"
     }
   },
-  "privacyPolicyUrl": "https://app.sceneagent.dev/privacy"
+  "privacyPolicyUrl": "https://app.sceneagent.dev/privacy",
+  "displayName": "SceneAgent",
+  "termsOfServiceUrl": "https://app.sceneagent.dev/terms",
+  "documentationUrl": "https://app.sceneagent.dev/agents.md",
+  "supportUrl": "https://github.com/lukehollis/sceneagent-mcp/issues"
 }
