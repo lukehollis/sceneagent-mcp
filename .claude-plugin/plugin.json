@@ -24,5 +24,6 @@
       "type": "http",
       "url": "https://app.sceneagent.dev/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://app.sceneagent.dev/privacy"
 }
