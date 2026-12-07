@@ -1,7 +1,7 @@
 {
   "name": "sceneagent",
-  "version": "1.0.2",
-  "description": "Turn 3D captures, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim and MuJoCo",
+  "version": "1.0.3",
+  "description": "Turn 3D scans, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim, Isaac Lab and MuJoCo, then run policy evaluations in them",
   "mcpServers": {
     "sceneagent": {
       "httpUrl": "https://app.sceneagent.dev/mcp"

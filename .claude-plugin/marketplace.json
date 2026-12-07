@@ -5,14 +5,14 @@
     "url": "https://sceneagent.dev"
   },
   "metadata": {
-    "description": "SceneAgent MCP connector for real2sim OpenUSD and MJCF robot simulation scenes"
+    "description": "SceneAgent MCP connector: scan to sim-ready OpenUSD and MJCF robot scenes, then policy evaluation in them"
   },
   "plugins": [
     {
       "name": "sceneagent",
       "source": "./",
-      "description": "Turn 3D captures, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim, Isaac Lab and MuJoCo",
-      "version": "1.0.2",
+      "description": "Turn 3D scans, Gaussian splats and video into sim-ready OpenUSD and MJCF robot scenes for Isaac Sim, Isaac Lab and MuJoCo, then run policy evaluations in them",
+      "version": "1.0.3",
       "category": "developer-tools",
       "homepage": "https://sceneagent.dev"
     }

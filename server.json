@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.sceneagent/sceneagent",
   "title": "SceneAgent: Real2Sim Scenes for Isaac Sim, MuJoCo and USD",
-  "description": "Real2sim: turn 3D scans, splats and video into sim-ready robot scenes for Isaac Sim and MuJoCo.",
-  "version": "1.0.1",
+  "description": "Turn 3D scans into sim-ready robot scenes for Isaac Sim and MuJoCo, then evaluate policies in them.",
+  "version": "1.0.3",
   "websiteUrl": "https://sceneagent.dev",
   "repository": {
     "url": "https://github.com/lukehollis/sceneagent-mcp",
